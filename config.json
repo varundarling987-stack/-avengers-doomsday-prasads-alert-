@@ -1,0 +1,10 @@
+{
+  "movie": "Avengers: Doomsday",
+  "city": "Hyderabad",
+  "theatre": "Prasads Multiplex",
+  "date": "2026-12-17",
+  "seat_preference": "Any available seats",
+  "booking_url": "https://in.bookmyshow.com/cinemas/HYD/prasads-multiplex-hyderabad/buytickets/PRHN/20261217",
+  "availability_feed_url_env": "AVAILABILITY_FEED_URL",
+  "notify_on_first_run": true
+}
